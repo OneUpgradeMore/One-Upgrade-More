@@ -26,6 +26,7 @@ Ye har topic par lagenge. Topic badle to ye hissa wahi rahega.
 - Pehle real stock footage. Real stock na mile tabhi scene se milti 3D realistic clip. Diagram nahi, laal glow nahi.
 - Visual topic se na mile to reel roko, pehle batao. Alag cheez laga kar mat do.
 - Quality se koi compromise nahi. Wait kar lo, ghatiya video mat do.
+- Script ke saath saath contact sheet bhi bana kar doge. Har shot ka visual pehle contact sheet me dikhega, ASiM ke approve ke baad hi video banegi.
 - Har pack me SEO title/tags, AI label line, pinned comment, caption.
 - Pinned comment script se mel khaye.
 - Ek ghar ki analogy har reel me.
