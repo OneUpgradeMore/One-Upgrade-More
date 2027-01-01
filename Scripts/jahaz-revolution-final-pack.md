@@ -23,10 +23,10 @@
 - Us din sabse lambi udaan 59 second, 852 feet — long video ke liye, reel mein nahi
 - Engine lagbhag 12 horsepower, mechanic Charlie Taylor ne madad ki
 - Pilot pet ke bal leta tha, car jaisa steering wheel nahi tha, control system alag tha
-- Aaj kuch bade jahaz 500 ke aas-paas log le ja sakte hain, long-haul udaan 16 ghante tak
+- Aaj kuch bade jahaz 500 ke aas-paas log le ja sakte hain, long-haul udaan 18 ghante tak, Singapore se New York
 - Aam jet 35,000 feet par, 850-900 km/h ke aas-paas
 - 2050: NASA aur researchers blended wing jaise design par study kar rahe hain, ye future concept hai, pakka plan nahi
-- Ghar ki analogy: 120 feet matlab lagbhag do bus ki lambai
+- Ghar ki analogy: 120 feet matlab lagbhag teen bus ki lambai
 
 Sources: NASA Wright Brothers history, NASA AACES 2050 study, Britannica. Publish se pehle exact page link check honge.
 
@@ -34,7 +34,7 @@ Sources: NASA Wright Brothers history, NASA AACES 2050 study, Britannica. Publis
 
 ## REEL SCRIPT (33 second, Hinglish, final)
 1. Pehla jahaz sirf 12 SECOND uda tha!
-2. 1903 mein Wright Brothers ka Flyer bas 120 feet gaya — matlab do bus ki lambai.
+2. 1903 mein Wright Brothers ka Flyer bas 120 feet gaya — matlab teen bus ki lambai.
 3. Pilot pet ke bal leta tha, car jaisa steering wheel bhi nahi tha!
 4. Aaj kuch bade jahaz 500 ke aas-paas log le ja sakte hain.
 5. Aur 2050 ke concept mein poora jahaz ek bada pankh ho sakta hai!
@@ -43,7 +43,7 @@ Sources: NASA Wright Brothers history, NASA AACES 2050 study, Britannica. Publis
 
 ## VOICE (Gemini Orus, tone direction)
 - Pehli line hairan karke, sabse tez, "12 SECOND" par zor
-- Dusri line dost ko raaz batane jaisi, "do bus" par halki hansi wala andaz
+- Dusri line dost ko raaz batane jaisi, "teen bus" par halki hansi wala andaz
 - Teesri line hairani badha kar
 - Chauthi line garv se, number par zor
 - Paanchvi line raaz kholne jaisi, dheere shuru tez khatm
@@ -55,7 +55,7 @@ Devanagari script Orus ke liye alag se di jayegi jab audio banana hoga.
 
 ## ENGLISH SHORTS SCRIPT (33 second, YouTube)
 1. The first airplane flew for just 12 seconds.
-2. In 1903, the Wright Flyer travelled only 120 feet — about two buses long.
+2. In 1903, the Wright Flyer travelled only 120 feet — about three buses long.
 3. Its pilot lay face-down, with no car-style steering wheel.
 4. Today, some huge airliners can carry around 500 passengers.
 5. But a 2050 concept could turn the whole aircraft into one blended wing.
@@ -85,13 +85,13 @@ Upar beech, word-by-word, safed bold, keyword peela #FFD400 — 12 SECOND, DO BU
 **Caption:** 1903 mein 120 feet, aaj 500 log, 2050 mein ek bada pankh? Kuch visuals AI/3D ki madad se bane hain, 2050 wala hissa NASA study par aadharit concept hai.
 **Hashtags:** #OneUpgradeMore #Jahaz #MachineKaSystem #HindiFacts #Aviation
 **Tags:** pehla jahaz kitni der uda, wright brothers hindi, jahaz ka itihaas, 2050 ka jahaz, blended wing body, future aircraft hindi, aviation facts hindi, machine ka system, one upgrade more, hindi facts
-**Pinned:** Sach batao, bina pilot wale jahaz mein baithoge?
+**Pinned:** Sach batao, 2050 wale ek pankh wale jahaz mein baithoge ya dar lagega?
 **AI label ON, CGI label concept shot par.**
 
 ---
 
 ## LONG VIDEO (8-10 minute, English, Format Bible)
-**Title:** 12 Seconds to 16 Hours: How the Airplane Was Reinvented
+**Title:** 12 Seconds to 18 Hours: How the Airplane Was Reinvented
 **Thumbnail:** Purana vs blended wing, text 12 SECONDS?
 **Chapters:** The Break / The Race / The Fix
 - 0:00 Cold open 12 second udaan, cut aaj ke jahaz par
